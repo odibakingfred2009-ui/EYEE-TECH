@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - E-TECH</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">E-TECH</div>
+    <nav class="navbar">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="hamburger" onclick="toggleMenu()">
+      <div></div><div></div><div></div>
+    </div>
+  </header>
+
+  <section>
+    <h1>About Us</h1>
+    <p>E-TECH (Eyee Tech) is a Nigerian technology company focused on software and website development, design, and data solutions.</p>
+
+    <h2>Founder & CEO</h2>
+    <img src="images/founder.jpg.jpg" alt="CEO Photo" width="250" style="border-radius: 12px; margin:20px 0;">
+    <p><strong>Okwori Augustine Adah</strong>, from Benue State, is the visionary founder of E-TECH.  
+    He currently serves as the <strong>Director General Service Administrative (DGSA)</strong> of Agatu Local Government in Benue.  
+    His leadership and passion drive the company’s mission to empower Africa with technology.</p>
+  </section>
+
+  <script>
+    function toggleMenu() {
+      document.querySelector(".navbar").classList.toggle("active");
+    }
+  </script>
+</body>
+</html>
